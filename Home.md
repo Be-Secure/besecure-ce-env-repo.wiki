@@ -3,13 +3,18 @@ Open source is enormous, and new releases, bug fixes, and patches are released o
 
 * Type of Be-Secure environments.
 ```
-1.  DO which include DevOPS & infra tools
+1.  DO (Environments which include DevOps & infra tools)
 
-2.  L&F for language and framework specific tool chains
+The DevOps environment is concerned with all types of open source tools used in DevOps and how they might be secured both in terms of source code and implementation. This would allow users to use secure DevOps technologies to implement DevSecOps. The security vulnerabilities in the listed DevOps tools will be investigated and remedied.
 
-3.  A for Application Specific tool chains 
+2.  L&F (Environments for language and framework specific tool chains)
 
-4.  DA handle Multiple distributed environments)
+The language and framework environment is concerned with all open source programming languages and frameworks that are used to construct diverse applications. In this environment these programming languages will be evaluated, and their flaws will be addressed.
+
+3.  A [Environments for Application Specific tool chains ]
+
+
+4.  DA [Environments handle Multiple distributed environments)]
 ```
 
 Detailed description about each environments are added under upcoming pages
