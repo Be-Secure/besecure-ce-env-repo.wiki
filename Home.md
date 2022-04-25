@@ -3,21 +3,25 @@ Open source is enormous, and new releases, bug fixes, and patches are released o
 
 * Type of Be-Secure environments.
 ```
-1.  DO (Environments which include DevOps & infra tools)
-
-The DevOps environment is concerned with all types of open source tools used in DevOps and how they might be secured both in terms of source code and implementation. This would allow users to use secure DevOps technologies to implement DevSecOps. The security vulnerabilities in the listed DevOps tools will be investigated and remedied.
-
-2.  L&F (Environments for language and framework specific tool chains)
-
-The language and framework environment is concerned with all open source programming languages and frameworks that are used to construct diverse applications. In this environment these programming languages will be evaluated, and their flaws will be addressed.
-
-3.  A [Environments for Application Specific tool chains ]
-
-
-4.  DA [Environments handle Multiple distributed environments)]
+1.  DO [Environments which include DevOps & infra tools]
 ```
 
-Detailed description about each environments are added under upcoming pages
+The DevOps environment is concerned with all types of open source tools used in DevOps and how they might be secured both in terms of source code and implementation. This would allow users to use secure DevOps technologies to implement DevSecOps. The security vulnerabilities in the listed DevOps tools will be investigated and remedied.
+```
+2.  L&F [Environments for language and framework specific tool chains]
+```
+The language and framework environment is concerned with all open source programming languages and frameworks that are used to construct diverse applications. In this environment these programming languages will be evaluated, and their flaws will be addressed.
+```
+3.  A [Environments for Application Specific tool chains ]
+```
+Environment is involved with all open source software and how it might be safeguarded.
+
+```
+4.  DA [Environments handle Multiple distributed environments)]
+```
+All open source distributed applications and blockchain frameworks are the emphasis of this environment. 
+
+Detailed description about each environments and corresponding ansible playbooks  are added under upcoming pages
 
 * [Demo On Setting up of a O31E lab in a Box a.k.a BeS Lab Box](https://github.com/Be-Secure/besecure-ce-env-repo/wiki/Be-Secure-Demo-Use--Cases)
 
