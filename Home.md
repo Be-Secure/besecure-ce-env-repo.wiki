@@ -3,7 +3,7 @@
 * general Description
 * purpose
 
-* Demo On Setting up of a O31E lab in a Box a.k.a BeS Lab Box  ( as link )
+* !(Demo On Setting up of a O31E lab in a Box a.k.a BeS Lab Box)[https://github.com/Be-Secure/besecure-ce-env-repo/wiki/Be-Secure-Demo-Use--Cases]
 
 
 
