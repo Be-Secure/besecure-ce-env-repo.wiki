@@ -27,7 +27,7 @@ Hygieia’s dashboards simplify the ability to view CICD pipelines in near real-
 
 ansible role for chrome
 
-This ansible role will install chrome browser.
+This ansible role will install chrome browser. 
 
 3. Environments: 
 
