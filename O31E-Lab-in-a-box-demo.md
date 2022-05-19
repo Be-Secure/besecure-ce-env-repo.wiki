@@ -1,5 +1,5 @@
 
-## Infra for Dashboard ( Setting up Lighthouse)
+## Infra for Dashboard ( Setting up Lighthouse) 
 
 This environment is used to create a dashboard that display the vulnerability assessment report and available patches.
 It will essentially provide a graphical representation of all accessible assessment reports. Each infra is basically an abstraction of the lab instance. 
